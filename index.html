@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="scripts/main.js" defer></script>
+</head>
+<body>
+    <div class="mainWrapper">
+
+        <div class="calculatorBox">
+
+            <div class="userInputBox">
+
+                <div class="inputLine">        
+                    <!-- User Principle -->
+                    <div class="lableLine">
+                        <label for="">Principle</label>                         
+                    </div>
+                    <div class="inputBox">
+                        <input type="number" id="userPrinciple">                         
+                    </div>                    
+                </div>
+                <!-- User Interest Rate -->
+                <div class="inputLine">                    
+                    <div class="lableLine">
+                        <label for="">Interest Rate</label>                         
+                    </div>
+                    <div class="inputBox">
+                        <input type="number" id="userInterest">                         
+                    </div>                    
+                </div>
+                <!-- User Time Table -->
+                <div class="inputLine">                    
+                    <div class="lableLine">
+                        <label for="">Time</label>                         
+                    </div>
+                    <div class="inputBox">
+                        <input type="number" id="userTime">                         
+                    </div>                    
+                </div>
+                <div class="submitLine">
+                    <button type="submit" id="calculateBtn">Calculate</button>    
+                </div>
+                
+
+            </div>
+
+            <div class="resultBox">
+                <div class="resultHeader">
+                    <h3>Your Results</h3>
+                </div>
+                <div class="resultBody"><p id="msgOut"></p></div>
+            </div>
+        </div>
+
+        
+    </div>
+</body>
+</html>

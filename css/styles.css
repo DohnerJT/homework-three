@@ -1,0 +1,61 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  margin-bottom: 16px;
+}
+
+.mainWrapper {
+  border: 2px solid green;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+.mainWrapper .calculatorBox {
+  width: 500px;
+}
+.mainWrapper .calculatorBox .userInputBox {
+  margin: 10px;
+  padding: 10px;
+  background-color: gray;
+}
+.mainWrapper .calculatorBox .userInputBox .inputLine {
+  display: flex;
+  justify-content: left;
+  align-items: flex-start;
+  margin-top: 5px;
+}
+.mainWrapper .calculatorBox .userInputBox .inputLine .lableLine {
+  width: 100px;
+}
+.mainWrapper .calculatorBox .userInputBox .inputLine .inputBox {
+  width: auto;
+}
+.mainWrapper .calculatorBox .userInputBox .submitLine {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.mainWrapper .calculatorBox .userInputBox .submitLine button {
+  width: 75px;
+  height: 30px;
+}
+.mainWrapper .calculatorBox .resultBox {
+  margin: 0 10px 10px 10px;
+  padding: 10px;
+  background-color: gray;
+  min-height: 100px;
+}
+.mainWrapper .calculatorBox .resultBox .resultHeader {
+  text-align: center;
+}
